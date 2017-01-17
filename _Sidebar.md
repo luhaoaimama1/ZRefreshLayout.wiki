@@ -1,1 +1,12 @@
 ## English
+[总览概要](https://github.com/luhaoaimama1/ZRefreshLayout/wiki)
+
+[AnimateBack 滚动状态的枚举](https://github.com/luhaoaimama1/ZRefreshLayout/wiki/AnimateBack-%E6%BB%9A%E5%8A%A8%E7%8A%B6%E6%80%81%E7%9A%84%E6%9E%9A%E4%B8%BE)
+
+[Config 全局配置](https://github.com/luhaoaimama1/ZRefreshLayout/wiki/Config-%E5%85%A8%E5%B1%80%E9%85%8D%E7%BD%AE)
+
+[IFooterView](https://github.com/luhaoaimama1/ZRefreshLayout/wiki/IFooterView)
+
+[IHeaderView](https://github.com/luhaoaimama1/ZRefreshLayout/wiki/IHeaderView)
+
+[IResistance 滑动映射](https://github.com/luhaoaimama1/ZRefreshLayout/wiki/IResistance)
