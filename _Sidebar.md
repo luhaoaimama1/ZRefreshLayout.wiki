@@ -12,3 +12,5 @@
 [IHeaderView](https://github.com/luhaoaimama1/ZRefreshLayout/wiki/IHeaderView)
 
 [IResistance 滑动映射](https://github.com/luhaoaimama1/ZRefreshLayout/wiki/IResistance)
+
+[更新日志 Update Logs](https://github.com/luhaoaimama1/ZRefreshLayout/wiki/%E6%9B%B4%E6%96%B0%E6%97%A5%E5%BF%97-Update-Logs)
