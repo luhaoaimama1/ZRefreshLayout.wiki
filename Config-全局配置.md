@@ -12,6 +12,7 @@
 
 ### 原理
 通过头部举例，我通过设置static全局头部,然后IHeader.clone_方法**复制一个实例**到**ZRefreshLayout的初始化**中；
+>Tips:如果clone_方法不写既返回null。这头部或者底部view为默认:sinaHeader与loadFooter
 
 For exmaple:
 ```
