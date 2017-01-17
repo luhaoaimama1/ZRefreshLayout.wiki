@@ -23,10 +23,11 @@ public interface IResistance {
 
 For exmaple:
 ```
-public class Damping implements IResistance {
+public class DampingHalf implements IResistance {
+
     @Override
     public IResistance clone_() {
-        Damping clone_ = new Damping();
+        DampingHalf clone_ = new DampingHalf();
         return clone_;
     }
     @Override
@@ -40,11 +41,11 @@ public class Damping implements IResistance {
 
 For exmaple:
 ```
-public class Damping2Head implements IResistance {
+public class DampingHalfToHead implements IResistance {
 
     @Override
     public IResistance clone_() {
-        Damping2Head clone_ = new Damping2Head();
+        DampingHalfToHead clone_ = new DampingHalfToHead();
         return clone_;
     }
 
