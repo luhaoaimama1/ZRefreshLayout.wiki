@@ -37,6 +37,7 @@ public class Damping implements IResistance {
 
 ### 滑动位置映射:滑动到头部高度则不可下拉
 
+For exmaple:
 ```
 public class Damping2Head implements IResistance {
 
