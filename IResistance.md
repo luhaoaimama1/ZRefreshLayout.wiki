@@ -17,6 +17,7 @@ public interface IResistance {
     int getOffSetYMapValue(int headerHeight,int offset);
 }
 ```
+>如果不设置IResistance 这没有映射,既滑动多少就多少~
 
 ### 滑动位置映射:滑动的一半
 
