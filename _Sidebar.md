@@ -3,7 +3,7 @@
 
 [AutoRefresh 写头部的逻辑顺序](https://github.com/luhaoaimama1/ZRefreshLayout/wiki/AutoRefresh-%E5%86%99%E5%A4%B4%E9%83%A8%E7%9A%84%E9%80%BB%E8%BE%91%E9%A1%BA%E5%BA%8F)
 
-[AnimateBack][en](https://github.com/luhaoaimama1/ZRefreshLayout/wiki/AnimateBack-%E6%BB%9A%E5%8A%A8%E7%8A%B6%E6%80%81%E7%9A%84%E6%9E%9A%E4%B8%BE)/[cn](https://github.com/luhaoaimama1/ZRefreshLayout/wiki/AnimateBack-,The-enum-of-the-smooth-scrollBack-state)
+[AnimateBack][en](https://github.com/luhaoaimama1/ZRefreshLayout/wiki/AnimateBack_en)/[cn](https://github.com/luhaoaimama1/ZRefreshLayout/wiki/AnimateBack_cn)
 
 [Config 全局配置](https://github.com/luhaoaimama1/ZRefreshLayout/wiki/Config-%E5%85%A8%E5%B1%80%E9%85%8D%E7%BD%AE)
 
