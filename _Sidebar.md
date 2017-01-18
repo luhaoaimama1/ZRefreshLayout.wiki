@@ -13,4 +13,4 @@
 
 [IResistance][en](https://github.com/luhaoaimama1/ZRefreshLayout/wiki/IResistance_en)/[cn](https://github.com/luhaoaimama1/ZRefreshLayout/wiki/IResistance_cn)
 
-[更新日志 Update Logs](https://github.com/luhaoaimama1/ZRefreshLayout/wiki/%E6%9B%B4%E6%96%B0%E6%97%A5%E5%BF%97-Update-Logs)
+[Update Logs][en](https://github.com/luhaoaimama1/ZRefreshLayout/wiki/Update-Logs_en)/[cn](https://github.com/luhaoaimama1/ZRefreshLayout/wiki/Update-Logs_cn)
