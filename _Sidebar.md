@@ -5,7 +5,7 @@
 
 [AnimateBack][en](https://github.com/luhaoaimama1/ZRefreshLayout/wiki/AnimateBack_en)/[cn](https://github.com/luhaoaimama1/ZRefreshLayout/wiki/AnimateBack_cn)
 
-[Global configuration][en](https://github.com/luhaoaimama1/ZRefreshLayout/wiki/Global-configuration_en)/[cn](https://github.com/luhaoaimama1/ZRefreshLayout/wiki/Global-configuration_cn)
+[GlobalConfiguration][en](https://github.com/luhaoaimama1/ZRefreshLayout/wiki/GlobalConfiguration_en)/[cn](https://github.com/luhaoaimama1/ZRefreshLayout/wiki/GlobalConfiguration_cn)
 
 [IFooterView](https://github.com/luhaoaimama1/ZRefreshLayout/wiki/IFooterView)
 
