@@ -1,3 +1,4 @@
+AnimateBack:The enum of the smooth scrollBack state;
 > **smoothScrollTo_(int dy)** map any  smooth scrollBack Method
 
 ```
