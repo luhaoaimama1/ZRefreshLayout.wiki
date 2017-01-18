@@ -9,9 +9,7 @@
 
 [IFooterView][en](https://github.com/luhaoaimama1/ZRefreshLayout/wiki/IFooterView_en)/[cn](https://github.com/luhaoaimama1/ZRefreshLayout/wiki/IFooterView_cn)
 
-[IFooterView](https://github.com/luhaoaimama1/ZRefreshLayout/wiki/IFooterView)
-
-[IHeaderView](https://github.com/luhaoaimama1/ZRefreshLayout/wiki/IHeaderView)
+[IHeaderView][en](https://github.com/luhaoaimama1/ZRefreshLayout/wiki/IHeaderView_en)/[cn](https://github.com/luhaoaimama1/ZRefreshLayout/wiki/IHeaderView_cn)
 
 [IResistance 滑动映射](https://github.com/luhaoaimama1/ZRefreshLayout/wiki/IResistance)
 
