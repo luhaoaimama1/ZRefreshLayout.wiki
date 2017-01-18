@@ -1,3 +1,4 @@
+AnimateBack:回滚状态的枚举
 >对应各种 smoothScrollTo_(int dy) 回滚方法
 
 ```
