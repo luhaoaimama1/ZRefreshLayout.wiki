@@ -1,3 +1,4 @@
+IResistance:滑动映射
 ### 接口
 ```
 public interface IResistance {
