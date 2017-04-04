@@ -108,7 +108,7 @@ For exmaple:
     }
 ```
 ###  clone_()
-请看[config 全局介绍里的原理](https://github.com/luhaoaimama1/ZRefreshLayout/wiki/Config-%E5%85%A8%E5%B1%80%E9%85%8D%E7%BD%AE)
+请看[config 全局介绍里的原理](https://github.com/luhaoaimama1/ZRefreshLayout/wiki/GlobalConfiguration_cn)
 
 
 
