@@ -1,4 +1,4 @@
 Welcome to the ZRefreshLayout wiki!
+![](https://ww3.sinaimg.cn/large/006tKfTcgy1fhx4dwl5fmj30yj0namxl.jpg)
 
-![](https://ww2.sinaimg.cn/large/006tNbRwly1fbthspgg0qj31kw0xrdjz.jpg)
 
